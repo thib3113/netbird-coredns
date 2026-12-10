@@ -1,4 +1,4 @@
-Last check : <!-- START last_run_sync -->`2026-12-09T00:02:46.499Z`<!-- END last_run_sync -->
+Last check : <!-- START last_run_sync -->`2026-12-10T00:03:31.790Z`<!-- END last_run_sync -->
 
 CoreDNS version : <!-- START latest_release_version -->`1.15.0`<!-- END latest_release_version -->
 
